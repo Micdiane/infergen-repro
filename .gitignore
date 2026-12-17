@@ -1,0 +1,17 @@
+# Only track source and project documentation by default.
+/*
+!/.gitignore
+!/README.md
+!/LICENSE*
+!/benchmark.py
+!/infergen/
+!/tests/
+/infergen/*
+!/infergen/*.py
+/tests/*
+!/tests/rules.py
+!/tests/states.py
+!/tests/training.py
+!/tests/v3probe.py
+!/tests/guards.py
+!/tests/v3run.py
